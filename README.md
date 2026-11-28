@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -132,4 +133,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
