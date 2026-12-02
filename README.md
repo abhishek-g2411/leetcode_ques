@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0877-stone-game) |
 | [1929-concatenation-of-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/1929-concatenation-of-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Sorting
 |  |
 | ------- |
@@ -134,4 +136,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0035-search-insert-position) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhishek-g2411/leetcode_ques/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
